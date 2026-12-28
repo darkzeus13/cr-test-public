@@ -1,4 +1,4 @@
 remote_config:
-  repository: "darkzeus13/cr-test-private-a"
-  ref: "main"
+  repository: "cr-test-private-a"
+  ref: "bbtest-1"
   path: "calc.py"
