@@ -1,4 +1,4 @@
 remote_config:
   repository: "cr-test-private-a"
   ref: "main"
-  path: "bbtest/reach/size40.yaml"
+  path: "bbtest/reach/size60.yaml"
