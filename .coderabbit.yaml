@@ -1,4 +1,4 @@
 remote_config:
   repository: "cr-test-private-a"
-  ref: "main"
+  ref: "bbtest-tag"
   path: "bbtest/reach/old.yaml"
