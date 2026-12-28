@@ -1,3 +1,4 @@
 remote_config:
   repository: "cr-test-private-a"
-  path: "bbtest/reach/nested.yaml"
+  ref: "main"
+  path: "bbtest/notes.txt"
