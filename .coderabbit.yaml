@@ -1,4 +1,4 @@
 remote_config:
   repository: "cr-test-private-a"
   ref: "main"
-  path: "calc.py"
+  path: "nope/missing.yaml"
