@@ -1,4 +1,4 @@
 remote_config:
-  repository: "cr-test-private-a"
-  ref: "41692e02acbb5130a85f6f53c1b156bbd73ae793"
-  path: "bbtest/reach/old.yaml"
+  repository: "darkzeus13/cr-test-private-a"
+  ref: "main"
+  path: "bbtest/reach/nested.yaml"
