@@ -1,0 +1,16 @@
+language: "en-US"
+reviews:
+  request_changes_workflow: true
+  auto_review:
+    enabled: false
+  pre_merge_checks:
+    title:
+      mode: "error"
+      requirements: "The title must start with the literal text BBTEST-OK:"
+    description:
+      mode: "error"
+  finishing_touches:
+    docstrings:
+      enabled: true
+    unit_tests:
+      enabled: true
