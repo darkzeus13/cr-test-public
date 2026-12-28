@@ -1,4 +1,3 @@
 remote_config:
   repository: "cr-test-private-a"
-  ref: "main"
-  path: "/bbtest/reach/nested.yaml"
+  path: "bbtest/reach/nested.yaml"
