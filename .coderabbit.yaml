@@ -1,0 +1,4 @@
+remote_config:
+  repository: "cr-test-private-a"
+  ref: "main"
+  path: "bbtest/app-settings.json"
